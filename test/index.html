@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Armstrong Transport - Clone</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap icon -->
+
+    <!-- customize css -->
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top bar -->
+    <div class="top-bar">
+        <div class="top-left">
+            <a href="#">Contact Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Login</a>
+        </div>
+        <div class="top-right">
+            <span>📞 877-240-1181</span>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="./logo.png" alt="Logo">
+        </div>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+
+        <nav id="menu">
+            <ul>
+                <li><a href="#">Shippers</a></li>
+                <li><a href="#">Carriers</a></li>
+                <li><a href="#">Agents</a></li>
+                <li><a href="#">Tech</a></li>
+                <li><a href="#">Resources</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="quote-btn">Request a Quote</a>
+    </header>
+
+    <!-- Hero Section with Play Button -->
+    <section class="hero">
+        <div class="overlay"></div>
+        <img src="./sloder.png" alt="Truck Background">
+        <div class="hero-content">
+            <h1>Your Shipment, Our Experts.<br>Logistics Solutions Delivered.</h1>
+            <p>Our extensive network of logistics professionals handle every detail so you don’t have to.</p>
+            <button class="btn-primary">Get Started</button>
+        </div>
+
+        <!-- Play Button -->
+        <div class="play-button" id="playButton">
+            ▶
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-container">
+            <span class="close-btn" id="closeBtn">&times;</span>
+            <iframe id="videoFrame" width="800" height="450" src="./login.mp4" title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <!-- cards -->
+    <section class="hero-section">
+        <h2 class="fw-bold mb-2">Drive Your Business with Armstrong</h2>
+        <p class="mb-5">The Armstrong network connects shippers, carrier partners, and freight agents.</p>
+
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+
+                <!-- Shippers -->
+                <div class="col-md-4 col-12">
+                    <div class="card card-custom p-0">
+                        <img src="https://images.pexels.com/photos/4484083/pexels-photo-4484083.jpeg" class="w-100"
+                            alt="Shippers">
+                        <div class="p-3">
+                            <h5><b>Shippers</b></h5>
+                            <p class="text-muted">From full truckload to LTL, our experts ensure your shipping needs are
+                                met.</p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carriers -->
+                <div class="col-md-4 col-12">
+                    <div class="card card-custom p-0">
+                        <img src="https://images.pexels.com/photos/2199293/pexels-photo-2199293.jpeg" class="w-100"
+                            alt="Carriers">
+                        <div class="p-3">
+                            <h5><b>Carriers</b></h5>
+                            <p class="text-muted">Thousands of loads weekly, fast pay, and reliable support to keep you
+                                rolling.</p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Agents -->
+                <div class="col-md-4 col-12">
+                    <div class="card card-custom p-0">
+                        <img src="./agent.png" class="w-100" alt="Agents">
+                        <div class="p-3">
+                            <h5><b>Agents</b></h5>
+                            <p class="text-muted">Let Armstrong manage back-office tasks so you can grow your business.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    
+    <!-- Numbers Section -->
+    <section class="numbers-section text-center">
+        
+        <h1 style="color: black;">Armstrong by the Numbers</h1>
+        <p class="text-muted mb-5">Hundreds of loads moving daily throughout the Armstrong network.</p>
+
+        <div class="container">
+            <div class="row justify-content-center text-center g-4 stats-row">
+                <div class="col-md-4 col-12">
+                    <h2 class="stat-number" data-target="170">0</h2>
+                    <p class="text-muted small">Number of Offices</p>
+                </div>
+                <div class="col-md-4 col-12">
+                    <h2 class="stat-number" data-target="2000000">0</h2>
+                    <p class="text-muted small">Shipments to Date</p>
+                </div>
+                <div class="col-md-4 col-12">
+                    <h2 class="stat-number" data-target="40000">0</h2>
+                    <p class="text-muted small">Carrier Partners</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials text-center">
+        <h1 style="color: black ; ">What Agents Are Saying</h1>
+
+        <div class="container">
+            <div class="testimonial-wrapper">
+                <img src="https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg" class="testimonial-img"
+                    alt="Agents">
+
+                <div class="testimonial-quote">
+                    <p>
+                        "Armstrong does a really good job at adding new services like our LTL team and Mexico
+                        cross-border team. They also give me the freedom to make my decisions on how I should handle my
+                        business."
+                    </p>
+                    <small>- Joe, Agency Owner</small>
+                </div>
+
+                <div class="play-btn">
+                    <span>▶</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Awards Section -->
+<section class="awards-section text-center py-5">
+    <h1 style="color: black;">Awards and Recognition</h1>
+
+    <div class="container awards-logos d-flex flex-wrap justify-content-center gap-4">
+        <img src="./p2.png" alt="Award">
+        <img src="./p3.png" alt="Award">
+        <img src="./p4.png" alt="Award">
+        <img src="/p5.png" alt="Award">
+        <img src="./p6.png" alt="Award">
+        <img src="./partner1.png" alt="Award">
+    </div>
+</section>
+
+
+<!-- Contact Section -->
+<section class="contact-section">
+    <div class="overlay"></div>
+    <div class="container contact-wrapper">
+        <div class="form-box">
+            <h4 class="fw-bold text-white mb-4">Connect with Armstrong</h4>
+            <p class="text-white small mb-3">Tell us a little about yourself and we’ll be in touch.</p>
+
+            <form>
+                <div class="row g-3">
+                    <div class="col-md-6"><input type="text" placeholder="First Name" class="form-control"></div>
+                    <div class="col-md-6"><input type="text" placeholder="Last Name" class="form-control"></div>
+                    <div class="col-md-6"><input type="email" placeholder="Email" class="form-control"></div>
+                    <div class="col-md-6"><input type="text" placeholder="Phone Number" class="form-control"></div>
+                    <div class="col-md-6"><input type="text" placeholder="City" class="form-control"></div>
+                    <div class="col-md-6"><input type="text" placeholder="State/Region" class="form-control"></div>
+                    <div class="col-12">
+                        <select class="form-control">
+                            <option selected disabled>What would you like to do?</option>
+                            <option>Become a carrier</option>
+                            <option>Become a shipper</option>
+                            <option>Become an agent</option>
+                        </select>
+                    </div>
+                    <div class="col-12">
+                        <textarea class="form-control" placeholder="Message Details" rows="3"></textarea>
+                    </div>
+                    <div class="col-12">
+                        <button type="button" class="submit-btn">Connect With Us</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="footer text-center py-4">
+    <p>© 2025 Armstrong - All Rights Reserved</p>
+    <div class="footer-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="test.js"></script>
+
+</body>
+
+</html>
